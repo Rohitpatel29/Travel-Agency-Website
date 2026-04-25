@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoVista - Premium Luxury Travel Experiences</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>RoVista</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-globe"></i> RoVista
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="destinations.html" class="nav-link">Destinations</a>
+                <a href="packages.html" class="nav-link">Packages</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop>
+            <source src="https://videos.pexels.com/video-files/4397284/4397284-hd_1920_1080_30fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Luxury Travel Experiences</h1>
+            <p class="hero-subtitle">Curated journeys to the world's most exclusive destinations</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Now</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('destinations').scrollIntoView({behavior: 'smooth'})">Explore More</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3 class="stat-number" data-count="150">0</h3>
+                <p class="stat-label">Destinations</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-count="25000">0</h3>
+                <p class="stat-label">Happy Travelers</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-count="500">0</h3>
+                <p class="stat-label">Tour Packages</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number" data-count="20">0</h3>
+                <p class="stat-label">Years Experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="featured" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Indian Destinations</h2>
+                <p>Experience the magic of India's most luxurious destinations</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1596521222316-a8ab0cc87282?w=500&h=400&fit=crop" alt="Kashmir">
+                        <div class="destination-overlay">
+                            <p>Kashmir</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Kashmir Paradise</h3>
+                        <p>Experience the pristine beauty of Dal Lake, snow-capped mountains, and Mughal gardens</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=500&h=400&fit=crop" alt="Goa">
+                        <div class="destination-overlay">
+                            <p>Goa</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Goa Beach Bliss</h3>
+                        <p>Tropical beaches, Portuguese architecture, and vibrant nightlife await</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1608848461950-0fed8e8e5b05?w=500&h=400&fit=crop" alt="Jaipur">
+                        <div class="destination-overlay">
+                            <p>Jaipur</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Jaipur's Royal Heritage</h3>
+                        <p>The Pink City beckons with palaces, temples, and royal Rajasthani culture</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1566552881560-0be862b7de9f?w=500&h=400&fit=crop" alt="Kerala">
+                        <div class="destination-overlay">
+                            <p>Kerala</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Kerala's Backwaters</h3>
+                        <p>Serene houseboats, lush plantations, and God's Own Country magic</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1599933575551-23634668a4a3?w=500&h=400&fit=crop" alt="Ladakh">
+                        <div class="destination-overlay">
+                            <p>Ladakh</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Ladakh's High Altitude</h3>
+                        <p>Majestic mountains, Buddhist monasteries, and adventure across the roof of India</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+
+                <div class="destination-card reveal">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1596521222316-a8ab0cc87282?w=500&h=400&fit=crop" alt="Manali">
+                        <div class="destination-overlay">
+                            <p>Manali</p>
+                        </div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Manali Mountain Retreat</h3>
+                        <p>Stunning Himalayan beauty with adventure and tranquility combined</p>
+                        <a href="destinations.html" class="link-arrow">Discover →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose RoVista</h2>
+                <p>Your trusted companion for extraordinary Indian journeys</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24/7 Concierge</h3>
+                    <p>Dedicated travel experts available round the clock to assist you</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Secure</h3>
+                    <p>Your bookings and payments are protected with military-grade encryption</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Premium Experiences</h3>
+                    <p>Handpicked luxury hotels and exclusive access to premium services</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h3>Expert Local Guides</h3>
+                    <p>Authentic experiences with knowledgeable local guides</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Exclusive Rewards</h3>
+                    <p>Earn points on every booking and unlock special perks</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Partner Support</h3>
+                    <p>Direct relationships with luxury hotels and resorts worldwide</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Traveler Testimonials</h2>
+                <p>What our guests say about their WanderLuxe experience</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"RoVista gave us the most magical Kerala experience. Their attention to detail and local insights were exceptional!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Anjali Kapoor</h4>
+                            <p>Kerala Backwaters, 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Our Rajasthan palace tour organized by RoVista was truly unforgettable. A perfect blend of luxury and culture!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RP</div>
+                        <div class="author-info">
+                            <h4>Rohit & Priya</h4>
+                            <p>Jaipur & Udaipur, 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Ladakh adventure with RoVista was mind-blowing! Professional guides and seamless logistics throughout!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">VJ</div>
+                        <div class="author-info">
+                            <h4>Vikram Joshi</h4>
+                            <p>Ladakh Adventure, 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Explore India With Exclusive Offers</h2>
+            <p>Subscribe to our newsletter for special Indian travel deals and destination insights</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20WanderLuxe%20Team" class="whatsapp-btn" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Dream Vacation</h2>
+                <button class="modal-close" onclick="document.getElementById('bookModal').style.display='none'">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="booking-form" id="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Destination *</label>
+                        <select required>
+                            <option value="">Select a destination</option>
+                            <option value="Bali">Bali</option>
+                            <option value="Maldives">Maldives</option>
+                            <option value="Santorini">Santorini</option>
+                            <option value="Dubai">Dubai</option>
+                            <option value="Paris">Paris</option>
+                            <option value="Swiss Alps">Swiss Alps</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Travel Date *</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Number of Travelers *</label>
+                        <input type="number" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Duration (Days) *</label>
+                        <input type="number" min="1" max="30" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Special Requests</label>
+                    <textarea placeholder="Tell us about your preferences"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>RoVista</h3>
+                <p>Your gateway to unforgettable luxury travel experiences across incredible India.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Luxury Hotels</a></li>
+                    <li><a href="#">Private Jets</a></li>
+                    <li><a href="#">Yacht Charters</a></li>
+                    <li><a href="#">Concierge</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@rovista.com</p>
+                <p>Phone: +91 (98) ROVISTA-1</p>
+                <p>Address: New Delhi, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RoVista. All rights reserved. Dekho Apna Desh!</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

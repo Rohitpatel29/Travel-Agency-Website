@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages - RoVista</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>RoVista</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-map"></i> RoVista
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="destinations.html" class="nav-link">Destinations</a>
+                <a href="packages.html" class="nav-link active">Packages</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero pkg-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Our Indian Tour Packages</h1>
+            <p class="hero-subtitle">Curated luxury experiences showcasing India's finest destinations</p>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Premium Indian Travel Packages</h2>
+                <p>Choose from our specially designed luxury packages across India</p>
+            </div>
+
+            <!-- Package Slider -->
+            <div class="packages-grid">
+                <!-- Package 1: Kerala Houseboat -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1566552881560-0be862b7de9f?w=400&h=300&fit=crop" alt="Kerala Backwaters">
+                        <div class="package-badge">Popular</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Kerala Backwaters Luxury</h3>
+                            <p class="package-duration">7 Days / 6 Nights</p>
+                        </div>
+                        <p class="package-description">Experience God's Own Country with houseboat cruises, spice plantations, and serene backwater beauty.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> 5-star houseboat stays</li>
+                                <li><i class="fas fa-check"></i> Daily Ayurvedic treatments</li>
+                                <li><i class="fas fa-check"></i> Spice plantation tours</li>
+                                <li><i class="fas fa-check"></i> Backwater cruises</li>
+                                <li><i class="fas fa-check"></i> Traditional Kerala cuisine</li>
+                                <li><i class="fas fa-check"></i> 24/7 concierge</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(450+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 1,19,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 2: Rajasthan Palace Tour -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1608848461950-0fed8e8e5b05?w=400&h=300&fit=crop" alt="Jaipur Palaces">
+                        <div class="package-badge premium">Premium</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Rajasthan Royal Heritage</h3>
+                            <p class="package-duration">9 Days / 8 Nights</p>
+                        </div>
+                        <p class="package-description">Explore the land of maharajas with palace stays in Jaipur, Udaipur, and Jodhpur in absolute royal comfort.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Palace hotel stays</li>
+                                <li><i class="fas fa-check"></i> Private heritage tours</li>
+                                <li><i class="fas fa-check"></i> Royal dining experiences</li>
+                                <li><i class="fas fa-check"></i> Desert safari</li>
+                                <li><i class="fas fa-check"></i> Personal guides</li>
+                                <li><i class="fas fa-check"></i> Royal welcome ceremonies</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(520+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 1,99,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 3: Ladakh Adventure -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1599933575551-23634668a4a3?w=400&h=300&fit=crop" alt="Ladakh">
+                        <div class="package-badge">Adventure</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Ladakh High Altitude Adventure</h3>
+                            <p class="package-duration">10 Days / 9 Nights</p>
+                        </div>
+                        <p class="package-description">Experience the roof of India with Buddhist monasteries, dramatic mountain passes, and thrilling mountain biking.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Luxury mountain lodges</li>
+                                <li><i class="fas fa-check"></i> Mountain bike adventures</li>
+                                <li><i class="fas fa-check"></i> Monastery tours</li>
+                                <li><i class="fas fa-check"></i> High-altitude treks</li>
+                                <li><i class="fas fa-check"></i> Cultural experiences</li>
+                                <li><i class="fas fa-check"></i> Professional guides</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(480+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 1,49,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 4: Spiritual Pilgrimage -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1599933575551-23634668a4a3?w=400&h=300&fit=crop" alt="Varanasi">
+                        <div class="package-badge">Popular</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Sacred Pilgrimage Journey</h3>
+                            <p class="package-duration">8 Days / 7 Nights</p>
+                        </div>
+                        <p class="package-description">Spiritual awakening in Varanasi, Agra, and Delhi with sacred rituals, temples, and profound cultural immersion.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Heritage hotel stays</li>
+                                <li><i class="fas fa-check"></i> Ganga Aarti ceremonies</li>
+                                <li><i class="fas fa-check"></i> Temple visits</li>
+                                <li><i class="fas fa-check"></i> Yoga & meditation</li>
+                                <li><i class="fas fa-check"></i> Local spiritual guides</li>
+                                <li><i class="fas fa-check"></i> Traditional meals</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(500+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 89,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 5: Goa Beach Getaway -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&h=300&fit=crop" alt="Goa">
+                        <div class="package-badge">Luxury</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Goa Tropical Paradise</h3>
+                            <p class="package-duration">6 Days / 5 Nights</p>
+                        </div>
+                        <p class="package-description">Tropical bliss on Goa's pristine beaches with water sports, Portuguese heritage, and vibrant nightlife.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Beachfront resorts</li>
+                                <li><i class="fas fa-check"></i> Water sports</li>
+                                <li><i class="fas fa-check"></i> Sunset cruises</li>
+                                <li><i class="fas fa-check"></i> Portuguese heritage tours</li>
+                                <li><i class="fas fa-check"></i> Beach spa treatments</li>
+                                <li><i class="fas fa-check"></i> Fine dining experiences</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(410+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 79,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 6: Andaman Island Escape -->
+                <div class="package-card reveal">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400&h=300&fit=crop" alt="Andaman">
+                        <div class="package-badge">Premium</div>
+                    </div>
+                    <div class="package-content">
+                        <div class="package-header">
+                            <h3>Andaman Island Escape</h3>
+                            <p class="package-duration">7 Days / 6 Nights</p>
+                        </div>
+                        <p class="package-description">Island paradise with world-class diving, pristine beaches, coral reefs, and tropical island luxury.</p>
+                        <div class="package-highlights">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Beach resort stays</li>
+                                <li><i class="fas fa-check"></i> Scuba diving expeditions</li>
+                                <li><i class="fas fa-check"></i> Island hopping tours</li>
+                                <li><i class="fas fa-check"></i> Snorkeling adventures</li>
+                                <li><i class="fas fa-check"></i> Beach spa therapies</li>
+                                <li><i class="fas fa-check"></i> Seafood dining</li>
+                            </ul>
+                        </div>
+                        <div class="package-footer">
+                            <div class="package-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="reviews">(390+ reviews)</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price-label">From</span>
+                                <h3 class="price">₹ 1,29,999</h3>
+                                <p class="price-info">per person</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('bookModal').style.display='flex'">Book Package</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Section -->
+    <section class="customization">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customized Indian Packages</h2>
+                <p>Don't find what you're looking for? We can design the perfect Indian package for you</p>
+            </div>
+            <div class="customization-content">
+                <div class="custom-info reveal">
+                    <h3>Design Your Perfect Indian Journey</h3>
+                    <p>Our expert team can create a bespoke travel experience tailored to your specific interests, budget, and travel style. Whether you're seeking pilgrimage tours, adventure treks, cultural immersions, or festival celebrations, we've got you covered.</p>
+                    <ul class="custom-features">
+                        <li><i class="fas fa-check-circle"></i> Personalized Indian itineraries</li>
+                        <li><i class="fas fa-check-circle"></i> Flexible dates and durations</li>
+                        <li><i class="fas fa-check-circle"></i> Multiple destination combinations</li>
+                        <li><i class="fas fa-check-circle"></i> Festival & event packages</li>
+                        <li><i class="fas fa-check-circle"></i> Expert local guides across India</li>
+                        <li><i class="fas fa-check-circle"></i> Premium support throughout</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="document.getElementById('contactModal').style.display='flex'">Create Custom Package</button>
+                </div>
+                <div class="custom-image reveal">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&h=500&fit=crop" alt="Custom Packages">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Explore India With Exclusive Offers</h2>
+            <p>Subscribe to our newsletter for special Indian travel deals and destination insights</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20WanderLuxe%20Team" class="whatsapp-btn" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Dream Vacation</h2>
+                <button class="modal-close" onclick="document.getElementById('bookModal').style.display='none'">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form class="booking-form" id="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Select Package *</label>
+                        <select required>
+                            <option value="">Choose a package</option>
+                        <option value="Kerala Backwaters Luxury">Kerala Backwaters Luxury</option>
+                            <option value="Rajasthan Royal Heritage">Rajasthan Royal Heritage</option>
+                            <option value="Ladakh High Altitude Adventure">Ladakh High Altitude Adventure</option>
+                            <option value="Sacred Pilgrimage Journey">Sacred Pilgrimage Journey</option>
+                            <option value="Goa Tropical Paradise">Goa Tropical Paradise</option>
+                            <option value="Andaman Island Escape">Andaman Island Escape</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Travel Date *</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Number of Travelers *</label>
+                        <input type="number" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Special Requests</label>
+                        <textarea placeholder="Tell us about your preferences"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>RoVista</h3>
+                <p>Your gateway to unforgettable luxury travel experiences across incredible India.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Luxury Hotels</a></li>
+                    <li><a href="#">Private Jets</a></li>
+                    <li><a href="#">Yacht Charters</a></li>
+                    <li><a href="#">Concierge</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@rovista.com</p>
+                <p>Phone: +91 (98) ROVISTA-1</p>
+                <p>Address: New Delhi, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RoVista. All rights reserved. Dekho Apna Desh!</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
